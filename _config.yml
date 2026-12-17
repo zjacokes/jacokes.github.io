@@ -1,11 +1,9 @@
 # Site settings
 title: "Zachary Jacokes, Data Scientist"
-description: "Data scientist specializing in biomedical and neuroscience data systems, full-time data enthusiast."
+description: "Data scientist building and testing the data systems behind multi-site clinical research."
 url: "https://www.jacokes.com"
 baseurl: ""
-author: "Zachary Jacokes"
-# post-grad
-# author: "Zachary Jacokes, Ph.D."
+author: "Zachary Jacokes, Ph.D."
 
 # Build settings
 markdown: kramdown

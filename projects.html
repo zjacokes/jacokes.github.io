@@ -50,15 +50,8 @@ description: "Data science and machine learning projects spanning neuroimaging p
         font-family: var(--mono);
     }
 
-    .project-card.placeholder {
-        border-style: dashed;
-        opacity: 0.5;
-        cursor: default;
-        pointer-events: none;
-    }
-
-    .project-card.placeholder .project-card-name {
-        color: var(--text-light);
+    .project-card:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
     }
 
     .projects-note {
@@ -94,27 +87,21 @@ description: "Data science and machine learning projects spanning neuroimaging p
 
     <a class="project-card" href="https://github.com/zjacokes/pca-lasso-feature-recovery" target="_blank" rel="noopener">
         <div class="project-card-name">PCA-LASSO Feature Recovery</div>
-        <div class="project-card-desc">Tests when common ML pipelines fail to recover true signal in noisy, high-dimensional settings, with implications for real-world data like neuroimaging and clinical datasets.</div>
-        <div class="project-card-meta">Python · scikit-learn</div>
+        <div class="project-card-desc">At similar accuracy, the two-stage method needed about one-seventh as many features as the LASSO-based alternatives. This repo compares four feature-selection pipelines on synthetic data where the right answer is known.</div>
+        <div class="project-card-meta">Python, scikit-learn</div>
     </a>
 
     <a class="project-card" href="https://github.com/zjacokes/sensory-gradient-asd" target="_blank" rel="noopener">
-        <div class="project-card-name">ASD Sensory Manifold Detection</div>
-        <div class="project-card-desc">Demonstrates that autistic Sensory Profile data is best characterized as a single dimension of sensory severity, which interacts significantly with functional sensorimotor activation during biological motion perception.</div>
-        <div class="project-card-meta">Python · scikit-learn</div>
+        <div class="project-card-name">Sensory Gradient in Autism</div>
+        <div class="project-card-desc">Autistic sensory traits form a continuous gradient, not separate subtypes. That gradient predicts functional connectivity between the insula and sensorimotor cortex during biological motion perception. Code behind the 2026 preprint.</div>
+        <div class="project-card-meta">Python, scikit-learn</div>
     </a>
 
     <a class="project-card" href="https://github.com/zjacokes/numpy-ann" target="_blank" rel="noopener">
-        <div class="project-card-name">Artificial Neural Net from Scratch (Numpy only)</div>
-        <div class="project-card-desc">Documents my journey on a fun class project from initial implementation to a revisitation three years down the line (with massive improvements!)</div>
-        <div class="project-card-meta">Python · numpy</div>
+        <div class="project-card-name">Neural Network from Scratch</div>
+        <div class="project-card-desc">Nearly doubled my original test accuracy, from 7.5% to 14.8% across 200 image classes, by going back three years later and working out what my class project got wrong. Built with only NumPy and Autograd.</div>
+        <div class="project-card-meta">Python, NumPy</div>
     </a>
-
-    <div class="project-card placeholder">
-        <div class="project-card-name">Coming soon</div>
-        <div class="project-card-desc">More projects being documented and uploaded.</div>
-        <div class="project-card-meta">—</div>
-    </div>
 
 </div>
 
