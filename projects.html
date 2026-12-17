@@ -4,107 +4,51 @@ title: Projects
 description: "Data science and machine learning projects spanning neuroimaging pipelines, clinical data systems, and reproducible research infrastructure."
 ---
 
-<style>
-    /* --- PROJECTS --- */
-    .projects-grid {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 1.2rem;
-        margin-bottom: 1.5rem;
-    }
+<h1 class="page-title">Projects</h1>
+<p class="lede">Selected work in data science and machine learning, with code.</p>
 
-    .project-card {
-        background: var(--card-bg);
-        border: 1px solid var(--border);
-        border-radius: 6px;
-        padding: 1.4rem;
-        transition: border-color 0.2s, box-shadow 0.2s;
-        text-decoration: none;
-        color: inherit;
-        display: block;
-    }
+<article class="project">
+    <div class="row">
+        <div class="aside">Feature selection<br>Python, scikit-learn</div>
+        <div>
+            <h2>Similar accuracy with one-seventh of the features</h2>
+            <p>High-dimensional models can predict well while picking different features every time you run them. I compared four feature-selection pipelines on synthetic data where the right answer is known. The two-stage PCA-LASSO method chose far fewer features than the LASSO-based alternatives.</p>
+            <div class="bars">
+                <p class="cap">Average features selected per train/test split (20 splits)</p>
+                <div class="bar mine"><span>PCA-then-LASSO</span><span class="track"><i style="width: 10.6%"></i>11</span></div>
+                <div class="bar"><span>LASSO only</span><span class="track"><i style="width: 75.6%"></i>80</span></div>
+                <div class="bar"><span>LASSO-then-PCA</span><span class="track"><i style="width: 80.0%"></i>85</span></div>
+            </div>
+            <p class="repo"><a href="https://github.com/zjacokes/pca-lasso-feature-recovery">pca-lasso-feature-recovery on GitHub</a></p>
+        </div>
+    </div>
+</article>
 
-    .project-card:hover {
-        border-color: var(--accent);
-        box-shadow: 0 2px 12px rgba(0,0,0,0.06);
-    }
+<article class="project">
+    <div class="row">
+        <div class="aside">Autism phenotyping<br>Python, scikit-learn, AFNI</div>
+        <div>
+            <h2>Sensory traits in autism form a gradient, not subtypes</h2>
+            <p>Clustering 223 autistic participants by sensory profile gave groups that fell apart on resampling. A continuous severity gradient fit better, and it predicted functional connectivity between the insula and sensorimotor cortex during biological motion perception. This is the code behind <a href="https://doi.org/10.64898/2026.04.29.26352062">our 2026 preprint</a>.</p>
+            <p class="repo"><a href="https://github.com/zjacokes/sensory-gradient-asd">sensory-gradient-asd on GitHub</a></p>
+        </div>
+    </div>
+</article>
 
-    .project-card-name {
-        font-family: var(--mono);
-        font-size: 0.88rem;
-        font-weight: 500;
-        color: var(--accent);
-        margin-bottom: 0.5rem;
-    }
+<article class="project">
+    <div class="row">
+        <div class="aside">Neural networks<br>Python, NumPy</div>
+        <div>
+            <h2>Fixing my own class project, three years later</h2>
+            <p>My original image classifier was built with only NumPy and Autograd, and it had bugs I didn’t understand at the time. I went back, worked out what went wrong, and nearly doubled its accuracy.</p>
+            <div class="bars">
+                <p class="cap">Test accuracy on 200 image classes (chance is 0.5%)</p>
+                <div class="bar mine"><span>2026 version</span><span class="track"><i style="width: 80.0%"></i>14.8%</span></div>
+                <div class="bar"><span>2023 original</span><span class="track"><i style="width: 40.7%"></i>7.5%</span></div>
+            </div>
+            <p class="repo"><a href="https://github.com/zjacokes/numpy-ann">numpy-ann on GitHub</a></p>
+        </div>
+    </div>
+</article>
 
-    .project-card-desc {
-        font-size: 0.85rem;
-        color: var(--text-muted);
-        line-height: 1.6;
-    }
-
-    .project-card-meta {
-        margin-top: 0.8rem;
-        font-size: 0.75rem;
-        color: var(--text-light);
-        font-family: var(--mono);
-    }
-
-    .project-card:last-child:nth-child(odd) {
-        grid-column: 1 / -1;
-    }
-
-    .projects-note {
-        margin-top: 1.5rem;
-        font-size: 0.88rem;
-        color: var(--text-light);
-    }
-
-    .projects-note a {
-        color: var(--accent);
-        text-decoration: none;
-    }
-
-    .projects-note a:hover {
-        text-decoration: underline;
-    }
-
-    @media (max-width: 600px) {
-        .projects-grid {
-            grid-template-columns: 1fr;
-        }
-    }
-</style>
-
-<div class="page-hero">
-    <h1>Projects</h1>
-    <p>Selected work in data science, machine learning, and research infrastructure.</p>
-</div>
-
-<div class="section-label">Projects</div>
-
-<div class="projects-grid">
-
-    <a class="project-card" href="https://github.com/zjacokes/pca-lasso-feature-recovery" target="_blank" rel="noopener">
-        <div class="project-card-name">PCA-LASSO Feature Recovery</div>
-        <div class="project-card-desc">At similar accuracy, the two-stage method needed about one-seventh as many features as the LASSO-based alternatives. This repo compares four feature-selection pipelines on synthetic data where the right answer is known.</div>
-        <div class="project-card-meta">Python, scikit-learn</div>
-    </a>
-
-    <a class="project-card" href="https://github.com/zjacokes/sensory-gradient-asd" target="_blank" rel="noopener">
-        <div class="project-card-name">Sensory Gradient in Autism</div>
-        <div class="project-card-desc">Autistic sensory traits form a continuous gradient, not separate subtypes. That gradient predicts functional connectivity between the insula and sensorimotor cortex during biological motion perception. Code behind the 2026 preprint.</div>
-        <div class="project-card-meta">Python, scikit-learn</div>
-    </a>
-
-    <a class="project-card" href="https://github.com/zjacokes/numpy-ann" target="_blank" rel="noopener">
-        <div class="project-card-name">Neural Network from Scratch</div>
-        <div class="project-card-desc">Nearly doubled my original test accuracy, from 7.5% to 14.8% across 200 image classes, by going back three years later and working out what my class project got wrong. Built with only NumPy and Autograd.</div>
-        <div class="project-card-meta">Python, NumPy</div>
-    </a>
-
-</div>
-
-<p class="projects-note">
-    More on <a href="https://github.com/zjacokes" target="_blank" rel="noopener">GitHub →</a>
-</p>
+<p>There’s more on <a href="https://github.com/zjacokes">my GitHub</a>.</p>

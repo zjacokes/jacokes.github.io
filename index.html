@@ -4,206 +4,34 @@ title: About
 description: "Data scientist at the University of Virginia. I run the data systems and lead statistical analyses for an NIH-funded multi-site study."
 ---
 
-<style>
-    /* --- HERO --- */
-    .hero {
-        display: flex;
-        align-items: flex-start;
-        gap: 3rem;
-        padding-top: 2rem;
-        margin-bottom: 4rem;
-    }
-
-    .hero-photo {
-        flex-shrink: 0;
-        width: 200px;
-    }
-
-    .hero-photo img {
-        width: 200px;
-        height: 200px;
-        border-radius: 50%;
-        object-fit: cover;
-        object-position: center top;
-        border: 3px solid var(--border);
-        display: block;
-    }
-
-    .hero-content {
-        flex: 1;
-        min-width: 0;
-    }
-
-    .hero h1 {
-        font-family: var(--serif);
-        font-size: 2.8rem;
-        font-weight: 300;
-        line-height: 1.2;
-        margin-bottom: 1.25rem;
-        letter-spacing: -0.02em;
-    }
-
-    .hero h1 strong {
-        font-weight: 600;
-    }
-
-    .hero .positioning {
-        font-size: 1.05rem;
-        line-height: 1.75;
-        color: var(--text-muted);
-        margin-bottom: 1rem;
-    }
-
-    .hero .personal {
-        font-size: 0.95rem;
-        line-height: 1.7;
-        color: var(--text-light);
-        margin-bottom: 2rem;
-        font-style: italic;
-    }
-
-    .hero-links {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-    }
-
-    .hero-links a {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 0.4rem;
-        font-size: 0.85rem;
-        font-weight: 500;
-        color: var(--accent);
-        text-decoration: none;
-        padding: 0.5rem 0;
-        width: calc(50% - 0.5rem);
-        border: 1px solid var(--accent);
-        border-radius: 4px;
-        transition: all 0.2s;
-        white-space: nowrap;
-    }
-
-    .hero-links a:hover {
-        background: var(--accent);
-        color: #fff;
-    }
-
-    .hero-links a svg {
-        width: 16px;
-        height: 16px;
-        flex-shrink: 0;
-    }
-
-    /* --- ABOUT --- */
-    .about-content {
-        font-size: 1rem;
-        line-height: 1.8;
-        color: var(--text-muted);
-        max-width: 640px;
-    }
-
-    .about-content p + p {
-        margin-top: 1rem;
-    }
-
-    .about-content h3 {
-        font-family: var(--serif);
-        font-size: 1.15rem;
-        font-weight: 600;
-        color: var(--text);
-        margin-top: 2rem;
-        margin-bottom: 0.5rem;
-        letter-spacing: -0.01em;
-    }
-
-    /* --- ANIMATIONS --- */
-    @keyframes fadeIn {
-        from { opacity: 0; transform: translateY(12px); }
-        to   { opacity: 1; transform: translateY(0); }
-    }
-
-    .hero-photo  { animation: fadeIn 0.5s ease forwards; }
-    .hero h1     { animation: fadeIn 0.6s ease 0.1s both; }
-    .positioning { animation: fadeIn 0.6s ease 0.2s both; }
-    .personal    { animation: fadeIn 0.6s ease 0.3s both; }
-    .hero-links  { animation: fadeIn 0.6s ease 0.4s both; }
-
-    /* --- MOBILE --- */
-    @media (max-width: 600px) {
-        .hero {
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            gap: 1.75rem;
-        }
-
-        .hero-links {
-            justify-content: center;
-        }
-
-        .hero h1 {
-            font-size: 2.1rem;
-        }
-    }
-</style>
-
-<!-- HERO -->
-<header class="hero">
-
-    <div class="hero-photo">
-        <img src="/assets/zj_headshot_web.jpg" alt="Zachary Jacokes">
-    </div>
-
-    <div class="hero-content">
-
-        <h1><strong>Zachary Jacokes, Ph.D.</strong></h1>
-
-        <p class="positioning">
+<section class="intro">
+    <div>
+        <h1>Zachary Jacokes, Ph.D.</h1>
+        <p class="now">
             I'm a data scientist at the University of Virginia, where I run the data systems 
             and lead statistical analyses for an NIH-funded multimodal, multi-site study. I 
             build the infrastructure behind clinical research and I test whether the 
             conclusions are meaningful and survive scrutiny.
         </p>
-
         <p class="personal">
             Outside of work, I'm a father of two young boys and a basketball and tennis 
             enthusiast. I enjoy thoughtful conversations and welcome opportunities to connect.
         </p>
-
-        <div class="hero-links">
-
-            <a href="mailto:zjacokes@gmail.com">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
-                Email
-            </a>
-
-            <a href="https://github.com/zjacokes" target="_blank" rel="noopener">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-                GitHub
-            </a>
-
-            <a href="https://scholar.google.com/citations?user=OF_IAGYAAAAJ" target="_blank" rel="noopener">
-                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 00-.491 6.347A48.62 48.62 0 0112 20.904a48.62 48.62 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.636 50.636 0 00-2.658-.813A59.906 59.906 0 0112 3.493a59.903 59.903 0 0110.399 5.84 50.717 50.717 0 00-2.658.814m-15.482 0A50.717 50.717 0 0112 13.489a50.702 50.702 0 017.74-3.342M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
-                Google Scholar
-            </a>
-
-            <a href="https://www.linkedin.com/in/zjacokes" target="_blank" rel="noopener">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                LinkedIn
-            </a>
-
-        </div>
-
+        <ul class="contact">
+            <li><a href="mailto:zjacokes@gmail.com">Email</a></li>
+            <li><a href="https://www.linkedin.com/in/zjacokes">LinkedIn</a></li>
+            <li><a href="https://github.com/zjacokes">GitHub</a></li>
+            <li><a href="https://scholar.google.com/citations?user=OF_IAGYAAAAJ">Google Scholar</a></li>
+        </ul>
     </div>
+    <img src="/assets/zj_headshot_web.jpg" width="720" height="860" alt="Zachary Jacokes">
+</section>
 
-</header>
+<section class="story">
 
-<!-- ABOUT -->
-<section id="about">
-    <div class="section-label">About Me</div>
-    <div class="about-content">
+    <div class="row">
+        <div class="aside"></div>
+        <div>
 
         <p>
             I used to think the beauty of data science was in the arc: raw data in, clean 
@@ -211,33 +39,43 @@ description: "Data scientist at the University of Virginia. I run the data syste
             naïve version you believe before you've spent years inside real datasets.
         </p>
         <p>
-            What I've learned is that I relish the process of building infrastructure that
-            ensures results replicate. The pipeline that makes an analysis repeatable across 
-            multiple sites. The quality checks that catch when a scanner drifts. The database 
-            design that means a clinician in Seattle and a clinician in Los Angeles are following 
-            denoted conventions. That's where the real work lives.
+            What I've actually learned is that the interesting part isn't the trajectory. 
+            It's the process of building everything so the structure holds up. The pipeline 
+            that makes an analysis repeatable across multiple sites. The quality checks that 
+            catch when a scanner drifts. The database design that means a clinician in Seattle 
+            and a clinician in Los Angeles are actually recording the same thing. That's where 
+            the real work lives.
         </p>
+        </div>
+    </div>
 
-        <h3>How I got here</h3>
+    <div class="row">
+        <div class="aside"><span>Emory, 2009–2013</span><span>Georgia Tech, 2013–2014</span></div>
+        <div>
+            <h2>How I got here</h2>
         <p>
-            I studied psychology at Emory, originally out of curiosity about how the mind works. 
-            Weirdly, I found myself gravitating toward the methodology rather than the clinical 
-            side though. The studies that stuck with me were the ones with disciplined design, 
+            I studied psychology at Emory, originally out of curiosity about how the mind 
+            works. What actually grabbed me wasn't the clinical side, though; it was the 
+            methodology. The studies that stuck with me were the ones with disciplined design, 
             and I got more interested in that than in the findings themselves.
         </p>
         <p>
             At Georgia Tech, I worked on a computational experiment using 
             expectation-maximization to model social smiling behavior, and that was the moment 
-            machine learning clicked conceptually. It became a tool I would point at messy 
-            problems to better understand them.
+            machine learning clicked. Not just conceptually, but as a tool you could point at 
+            a messy problem and get structure out of.
         </p>
         <p>
             After that, the direction was pretty clear. I wanted to be the person who makes 
-            the whole analysis process possible, from experiemental design to running the 
-            models themselves.
+            the analysis possible, not just the person who runs it.
         </p>
+        </div>
+    </div>
 
-        <h3>The multi-site years</h3>
+    <div class="row">
+        <div class="aside"><span>USC, 2015–2019</span><span>UVA, 2019–2021</span></div>
+        <div>
+            <h2>The multi-site years</h2>
         <p>
             I spent four years at USC's Lab of Neuroimaging working as part of a data 
             coordination center for a multi-site study. The job was making sure data collected 
@@ -254,13 +92,18 @@ description: "Data scientist at the University of Virginia. I run the data syste
             people touch one piece of a data pipeline. I've worked across all of it, from data 
             entry to model output.
         </p>
+        </div>
+    </div>
 
-        <h3>PhD Journey</h3>
+    <div class="row">
+        <div class="aside"><span>UVA, 2021–2026</span></div>
+        <div>
+            <h2>The PhD</h2>
         <p>
-            I already knew how to build infrastructure, so the doctorate was aimed at going 
-            deeper on what happens inside that infrastructure. How to represent and model 
-            high-dimensional biomedical data, and, importantly, how you know whether what 
-            you've found is real.
+            I already knew how to build infrastructure, so the doctorate wasn't a pivot. It 
+            was about going deeper on what happens inside that infrastructure. How to represent 
+            and model high-dimensional biomedical data, and, importantly, how you know whether 
+            what you've found is real.
         </p>
         <p>
             My research boils down to one question: can you extract reliable signal from noisy, 
@@ -268,11 +111,20 @@ description: "Data scientist at the University of Virginia. I run the data syste
             spectral embeddings, cross-site harmonization, and brain-behavior modeling, but the 
             common thread is skepticism. When you're working with data from multiple sites, the 
             hardest problem is figuring out whether the pattern you found would survive a 
-            different scanner, a different cohort, or a different Tuesday. That's what is most 
-            important to me, and I proved it's easier said than done in my dissertation.
+            different scanner, a different cohort, or a different Tuesday. Once that's clear, 
+            modeling becomes a question of fit, not faith.
         </p>
+            <figure>
+                <img src="/assets/dissertation_defense_web.jpg" width="1280" height="830" loading="lazy" alt="Zachary Jacokes at a podium beside the title slide of his dissertation defense">
+                <figcaption>Defending my dissertation, April 7, 2026.</figcaption>
+            </figure>
+        </div>
+    </div>
 
-        <h3>What I do</h3>
+    <div class="row">
+        <div class="aside"><span>UVA, 2026–present</span></div>
+        <div>
+            <h2>What I do</h2>
         <p>
             I build and run data systems in biomedical environments where nothing is simple: 
             multi-site studies, inconsistent inputs, regulatory constraints, and evolving 
@@ -287,8 +139,13 @@ description: "Data scientist at the University of Virginia. I run the data syste
             you haven't learned anything. And if the whole system falls apart when you're not 
             watching it, it's not a system.
         </p>
+        </div>
+    </div>
 
-        <h3>What's next</h3>
+    <div class="row">
+        <div class="aside"></div>
+        <div>
+            <h2>What's next</h2>
         <p>
             I'm drawn to problems where the answers aren't settled. Real-world evidence, 
             neurotechnology, clinical data platforms; places where the data are messy because 
@@ -302,6 +159,7 @@ description: "Data scientist at the University of Virginia. I run the data syste
             models that make complex data usable reliably, at scale, and without anyone having 
             to hold them together by hand.
         </p>
-
+        </div>
     </div>
+
 </section>
