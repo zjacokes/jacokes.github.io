@@ -73,6 +73,16 @@ main { flex: 1; }
 .project h2 { font-size: 1.55rem; margin-bottom: 12px; }
 .project p + p { margin-top: 14px; }
 .project .repo { font-family: var(--sans); font-size: 0.9rem; }
+.project .repo a + a { margin-left: 20px; }
+.project .shot { margin: 22px 0 18px; }
+.project .shot img { border: 1px solid var(--line); }
+.project .scroll { overflow-x: auto; margin: 20px 0; }
+.results { width: 100%; border-collapse: collapse; font-family: var(--sans); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.results caption { text-align: left; color: var(--muted); margin-bottom: 6px; }
+.results th, .results td { text-align: right; font-weight: 400; padding: 8px 0 8px 16px; border-bottom: 1px solid var(--line); vertical-align: bottom; }
+.results tbody th { text-align: left; padding-left: 0; }
+.results .mine { color: var(--green); }
+.results .mine, .results .best { font-weight: 650; }
 .bars { margin: 20px 0; font-family: var(--sans); font-size: 0.85rem; }
 .bars .cap { color: var(--muted); margin-bottom: 10px; }
 .bar { display: grid; grid-template-columns: 130px 1fr; align-items: center; gap: 12px; margin-top: 6px; }

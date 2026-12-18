@@ -5,21 +5,46 @@ description: "Data science and machine learning projects spanning neuroimaging p
 ---
 
 <h1 class="page-title">Projects</h1>
-<p class="lede">Selected work in data science and machine learning, with code.</p>
+<p class="lede">Selected work in data systems, data science, and machine learning, with code.</p>
+
+<article class="project">
+    <div class="row">
+        <div class="aside">Research data systems<br>JavaScript, Python</div>
+        <div>
+            <h2>Catching data problems while they can still be fixed</h2>
+            <p>At work I build dashboards that let study staff check their own data. This is a public demo you can try, using a made-up study of 600 people at six clinics. I planted errors in the data for it to find: one clinic’s reaction times jump partway through, another stops returning questionnaires, and some values are in the wrong unit.</p>
+            <p>It checks each file, compares the sites, tracks missing data, and summarizes the groups. I also measured how often it raises a false alarm. When I shuffled the data 1,000 times so that nothing was really wrong, 5.5% of the shuffled studies set off a site flag.</p>
+            <figure class="shot">
+                <a href="https://zjacokes.github.io/cohort-dashboard-demo/"><img src="/assets/cohort-dashboard.png" width="1280" height="485" loading="lazy" alt="Dashboard charts of reaction time at three clinics. Two are steady. The third, Calder, is flagged because its average rose from 539 to 623 milliseconds in March 2026."></a>
+            </figure>
+            <p class="repo"><a href="https://zjacokes.github.io/cohort-dashboard-demo/">Try the dashboard</a> <a href="https://github.com/zjacokes/cohort-dashboard-demo">cohort-dashboard-demo on GitHub</a></p>
+        </div>
+    </div>
+</article>
 
 <article class="project">
     <div class="row">
         <div class="aside">Feature selection<br>Python, scikit-learn</div>
         <div>
-            <h2>Similar accuracy with one-seventh of the features</h2>
-            <p>High-dimensional models can predict well while picking different features every time you run them. I compared four feature-selection pipelines on synthetic data where the right answer is known. The two-stage PCA-LASSO method chose far fewer features than the LASSO-based alternatives.</p>
-            <div class="bars">
-                <p class="cap">Average features selected per train/test split (20 splits)</p>
-                <div class="bar mine"><span>PCA-then-LASSO</span><span class="track"><i style="width: 10.6%"></i>11</span></div>
-                <div class="bar"><span>LASSO only</span><span class="track"><i style="width: 75.6%"></i>80</span></div>
-                <div class="bar"><span>LASSO-then-PCA</span><span class="track"><i style="width: 80.0%"></i>85</span></div>
+            <h2>Fewer features, chosen more consistently</h2>
+            <p>High-dimensional models can predict well while picking different features every time you run them. I compared feature-selection pipelines on synthetic data where the right answer is known: 245 features, of which 35 carry real signal. The two-stage PCA-LASSO method matched the LASSO-based alternatives on accuracy with far fewer features, and it picked more of the same ones each time.</p>
+            <div class="scroll">
+                <table class="results">
+                    <caption>Averages over 20 train/test splits. Bold marks the best result where methods clearly differ.</caption>
+                    <thead>
+                        <tr><td></td><th scope="col" class="mine">PCA, then LASSO</th><th scope="col">LASSO only</th><th scope="col">LASSO, then PCA</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Features selected</th><td class="best">11</td><td>80</td><td>85</td></tr>
+                        <tr><th scope="row">Accuracy (test AUROC)</th><td>0.63</td><td>0.62</td><td>0.62</td></tr>
+                        <tr><th scope="row">Stability across splits (0 to 1)</th><td class="best">0.52</td><td>0.28</td><td>0.21</td></tr>
+                        <tr><th scope="row">Selected features that are real</th><td class="best">51%</td><td>23%</td><td>22%</td></tr>
+                        <tr><th scope="row">Real features that were found</th><td>15%</td><td>39%</td><td class="best">41%</td></tr>
+                    </tbody>
+                </table>
             </div>
-            <p class="repo"><a href="https://github.com/zjacokes/pca-lasso-feature-recovery">pca-lasso-feature-recovery on GitHub</a></p>
+            <p>The trade-off is that a short list leaves out more of the real features. Ordinary PCA on all 245 features predicted slightly better (0.68) but gives no feature list at all. On 10 more simulated datasets, PCA-LASSO was the most stable of the three every time, and the LASSO methods typically selected four to five times as many features.</p>
+            <p class="repo"><a href="https://github.com/zjacokes/pca-lasso-feature-recovery#headline-result">pca-lasso-feature-recovery on GitHub</a>, with the command that reproduces this table</p>
         </div>
     </div>
 </article>
